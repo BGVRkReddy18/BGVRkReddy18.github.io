@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Krishna Reddy — AI / ML Engineer · GenAI, LLMs & RAG</title>
+  <meta name="description" content="Krishna Reddy — AI & ML Engineer building LLM applications, RAG systems and machine-learning models, backed by solid software engineering. M.Tech CSE (AI & ML), Amity University Hyderabad." />
+  <meta name="author" content="Krishna Reddy" />
+  <meta name="theme-color" content="#070a12" />
+  <meta name="color-scheme" content="dark" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Krishna Reddy — AI / ML Engineer · GenAI, LLMs & RAG" />
+  <meta property="og:description" content="AI & ML Engineer building LLM applications, RAG systems and machine-learning models — engineered for production." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Krishna Reddy — AI / ML Engineer · GenAI, LLMs & RAG" />
+  <meta name="twitter:description" content="AI & ML Engineer building LLM applications, RAG systems and machine-learning models — engineered for production." />
+
+  <script>document.documentElement.classList.add('js')</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Krishna Reddy",
+    "jobTitle": "AI / ML Engineer",
+    "knowsAbout": ["Artificial Intelligence", "Machine Learning", "Generative AI", "Large Language Models", "Retrieval-Augmented Generation", "Python", "FastAPI"],
+    "address": { "@type": "PostalAddress", "addressLocality": "Hyderabad", "addressCountry": "IN" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Chandigarh University" },
+      { "@type": "CollegeOrUniversity", "name": "Amity University Hyderabad" }
+    ],
+    "sameAs": [
+      "https://github.com/BGVRkReddy18",
+      "https://www.linkedin.com/in/bgvr-krishna-reddy-4aa6b61b1/"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm18 2-10 6L2 7"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m-5-5 5 5 5-5M4 21h16"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M9 9h10a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H11a2 2 0 0 1-2-2V9Zm-4 6H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Zm0-9a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="m21 21-4.3-4.3M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14Z"/></symbol>
+    <symbol id="i-command" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M9 6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3V6Z"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 3h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm0 10h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2Zm2-6h.01M6 17h.01"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1M12 8l1.5 2.5L16 12l-2.5 1.5L12 16l-1.5-2.5L8 12l2.5-1.5L12 8Z"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 3v18h18M7 15l4-4 3 3 6-7"/></symbol>
+    <symbol id="i-branch" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M6 3v12m0 0a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm12-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm0 0a9 9 0 0 1-9 9"/></symbol>
+    <symbol id="i-db" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 8c4.97 0 9-1.34 9-3s-4.03-3-9-3-9 1.34-9 3 4.03 3 9 3Zm9 4c0 1.66-4 3-9 3s-9-1.34-9-3m0-7v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Zm-3-10 2 2 4-4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m5 12 5 5L20 7"/></symbol>
+  </svg>
+
+  <!-- Preloader -->
+  <div id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <div class="preloader-mark">KR<span>.</span></div>
+      <div class="preloader-row">
+        <span class="preloader-label">Initialising neural core</span>
+        <span class="preloader-count">000</span>
+      </div>
+      <div class="preloader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Background layers -->
+  <canvas id="webgl" aria-hidden="true"></canvas>
+  <div class="bg-fallback" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Cursor -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"><span class="cursor-label"></span></div>
+
+  <!-- Scroll progress -->
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <!-- Navigation -->
+  <header id="navbar">
+    <nav class="nav-shell" aria-label="Primary">
+      <a href="#hero" class="nav-brand" aria-label="Krishna Reddy — home">
+        <span class="brand-mark">KR</span>
+        <span class="brand-text">Krishna Reddy</span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a class="nav-link" data-section="about" href="#about"><span class="nav-num">01</span>About</a>
+        <a class="nav-link" data-section="expertise" href="#expertise"><span class="nav-num">02</span>Expertise</a>
+        <a class="nav-link" data-section="stack" href="#stack"><span class="nav-num">03</span>Stack</a>
+        <a class="nav-link" data-section="work" href="#work"><span class="nav-num">04</span>Work</a>
+        <a class="nav-link" data-section="journey" href="#journey"><span class="nav-num">05</span>Journey</a>
+        <a class="nav-link" data-section="contact" href="#contact"><span class="nav-num">06</span>Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="nav-cmd" type="button" data-open-palette aria-label="Open command menu">
+          <svg width="14" height="14"><use href="#i-command"/></svg><span>K</span>
+        </button>
+        <a href="/resume.pdf" class="nav-resume" data-resume download>Résumé</a>
+        <button id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section id="hero" class="hero" data-section>
+      <div class="container hero-inner">
+        <p class="hero-eyebrow" data-intro>
+          <span class="status-dot"></span>
+          Open to AI Engineer · ML Engineer · GenAI roles
+        </p>
+
+        <h1 class="hero-name" aria-label="Krishna Reddy">
+          <span class="line"><span data-split>Krishna</span></span>
+          <span class="line line-serif"><span data-split>Reddy</span></span>
+        </h1>
+
+        <p class="hero-role" data-intro>
+          <span class="role-prompt">~/krishna $</span>
+          <span class="typewriter" aria-live="polite">AI Engineer</span><span class="caret" aria-hidden="true"></span>
+        </p>
+
+        <p class="hero-tagline" data-intro>
+          I build AI that reads, retrieves and <em>reasons</em> — LLM &amp; RAG applications,
+          machine-learning models, and the production software that carries them to real users.
+        </p>
+
+        <div class="hero-ctas" data-intro>
+          <a href="#work" class="btn btn-primary magnetic">
+            <span>Explore my work</span>
+            <svg width="18" height="18"><use href="#i-arrow"/></svg>
+          </a>
+          <a href="/resume.pdf" class="btn btn-ghost magnetic" data-resume download>
+            <svg width="18" height="18"><use href="#i-download"/></svg>
+            <span>Résumé</span>
+          </a>
+          <div class="hero-socials">
+            <a href="https://github.com/BGVRkReddy18" target="_blank" rel="noopener noreferrer" class="icon-btn magnetic" aria-label="GitHub" data-cursor="GitHub">
+              <svg width="20" height="20"><use href="#i-github"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/bgvr-krishna-reddy-4aa6b61b1/" target="_blank" rel="noopener noreferrer" class="icon-btn magnetic" aria-label="LinkedIn" data-cursor="LinkedIn">
+              <svg width="20" height="20"><use href="#i-linkedin"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero-meta" data-intro>
+        <div class="meta-item">
+          <span class="meta-label">Based in</span>
+          <span class="meta-value">Hyderabad, IN · <span data-clock>--:--</span> IST</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Currently</span>
+          <span class="meta-value">M.Tech CSE (AI &amp; ML)</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Focus</span>
+          <span class="meta-value">LLMs · RAG · Machine Learning</span>
+        </div>
+        <a href="#about" class="scroll-cue" aria-label="Scroll to About">
+          <span>Scroll</span><span class="scroll-line"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section" data-section>
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-index">01</span>
+          <span class="section-kicker">About</span>
+          <span class="section-rule"></span>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-lead">
+            <h2 class="section-title" data-split-words>An AI engineer who still cares about <em>the engineering</em>.</h2>
+            <div class="about-copy">
+              <p class="reveal">I'm Krishna — an M.Tech student in <strong>Computer Science (AI &amp; Machine Learning)</strong> at Amity University Hyderabad. I'm happiest where research meets engineering: taking an idea from a paper or a notebook and turning it into something people can actually use.</p>
+              <p class="reveal">My focus is <strong>Generative AI, LLM agents and Retrieval-Augmented Generation</strong>, grounded in classical machine learning. I've built fraud detection on streaming Kafka data, RAG over Medicare manuals, agents that write and verify their own SQL, and tooling that tells you when an LLM change made things worse.</p>
+              <p class="reveal">I care about the unglamorous parts too — held-out evaluation, drift monitoring, CI, containers — and I publish my failures next to my results. That's what separates a demo from a product.</p>
+              <p class="reveal">Away from the keyboard you'll find me reading AI research papers, exploring new tech, or following cricket.</p>
+              <p class="about-sign reveal">— Krishna<span>.</span></p>
+            </div>
+          </div>
+
+          <aside class="about-side">
+            <div class="stats">
+              <div class="stat card spotlight reveal">
+                <span class="stat-value"><span data-count="9.31" data-decimals="2">9.31</span></span>
+                <span class="stat-label">M.Tech CGPA</span>
+              </div>
+              <div class="stat card spotlight reveal">
+                <span class="stat-value"><span data-count="12">12</span></span>
+                <span class="stat-label">Open-source projects</span>
+              </div>
+              <div class="stat card spotlight reveal">
+                <span class="stat-value"><span data-count="10">10</span></span>
+                <span class="stat-label">Live demos</span>
+              </div>
+              <div class="stat card spotlight reveal">
+                <span class="stat-value"><span data-count="2">2</span></span>
+                <span class="stat-label">Published papers</span>
+              </div>
+            </div>
+
+            <div class="now-card card spotlight reveal">
+              <div class="now-head">
+                <span class="chip chip-live"><span class="status-dot"></span>Now</span>
+                <span class="now-date mono">2025 — 2027</span>
+              </div>
+              <ul class="now-list">
+                <li><span class="now-key">Studying</span><span>M.Tech CSE (AI &amp; ML), Amity University</span></li>
+                <li><span class="now-key">Exploring</span><span>Agent reliability &amp; LLM evaluation</span></li>
+                <li><span class="now-key">Building</span><span>Agentic AI systems that show their work</span></li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>RAG</span><i>✦</i><span>AI agents</span><i>✦</i><span>LLM evaluation</span><i>✦</i><span>fine-tuning</span><i>✦</i><span>XGBoost</span><i>✦</i><span>vector search</span><i>✦</i><span>FastAPI</span><i>✦</i><span>MLOps</span><i>✦</i><span>Kafka</span><i>✦</i><span>forecasting</span><i>✦</i>
+        <span>RAG</span><i>✦</i><span>AI agents</span><i>✦</i><span>LLM evaluation</span><i>✦</i><span>fine-tuning</span><i>✦</i><span>XGBoost</span><i>✦</i><span>vector search</span><i>✦</i><span>FastAPI</span><i>✦</i><span>MLOps</span><i>✦</i><span>Kafka</span><i>✦</i><span>forecasting</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============ EXPERTISE ============ -->
+    <section id="expertise" class="section" data-section>
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-index">02</span>
+          <span class="section-kicker">Expertise</span>
+          <span class="section-rule"></span>
+        </header>
+        <div class="expertise-intro">
+          <h2 class="section-title" data-split-words>From model to product, <em>end to end</em>.</h2>
+          <p class="section-sub reveal">Four disciplines I bring together — so an AI idea doesn't stop at the notebook, but becomes a dependable system.</p>
+        </div>
+
+        <div class="focus-grid">
+          <article class="focus-card focus-primary card spotlight reveal">
+            <div class="focus-top"><span class="focus-num">i.</span><span class="focus-role">AI Engineer · LLM Engineer</span></div>
+            <h3>LLM &amp; RAG Systems</h3>
+            <p>Hybrid retrieval (BM25 + vectors, rank fusion, cross-encoder reranking) that grounds models in real data and cites its sources — plus agents that plan, call tools and verify their own output.</p>
+            <div class="tags"><span class="tag">Hybrid RAG</span><span class="tag">AI Agents</span><span class="tag">FAISS</span><span class="tag">ChromaDB</span><span class="tag">pgvector</span></div>
+          </article>
+          <article class="focus-card card spotlight reveal">
+            <div class="focus-top"><span class="focus-num">ii.</span><span class="focus-role">GenAI Engineer</span></div>
+            <h3>Generative AI</h3>
+            <p>Structured outputs, guardrails and statistical evaluation that make GenAI behave predictably — plus LoRA fine-tuning when prompting isn't enough.</p>
+            <div class="tags"><span class="tag">LLM Evaluation</span><span class="tag">Guardrails</span><span class="tag">LoRA</span><span class="tag">Ollama</span><span class="tag">Claude</span></div>
+          </article>
+          <article class="focus-card card spotlight reveal">
+            <div class="focus-top"><span class="focus-num">iii.</span><span class="focus-role">ML Engineer</span></div>
+            <h3>Machine Learning</h3>
+            <p>Gradient-boosted models with SHAP explanations, forecasting with calibrated uncertainty, and models that detect drift and retrain — evaluated on future data, never shuffled.</p>
+            <div class="tags"><span class="tag">XGBoost</span><span class="tag">LightGBM</span><span class="tag">SHAP</span><span class="tag">MLflow</span><span class="tag">DVC</span></div>
+          </article>
+          <article class="focus-card card spotlight reveal">
+            <div class="focus-top"><span class="focus-num">iv.</span><span class="focus-role">Software Developer</span></div>
+            <h3>Production Software</h3>
+            <p>The part many AI projects skip — streaming pipelines, async APIs, auth, CI and monitoring, so models actually reach the people they're built for.</p>
+            <div class="tags"><span class="tag">FastAPI</span><span class="tag">Kafka</span><span class="tag">Django</span><span class="tag">Docker</span><span class="tag">Next.js</span></div>
+          </article>
+        </div>
+
+        <div class="pipeline card reveal">
+          <div class="pl-head">
+            <h3 class="pl-title">Anatomy of a <em>RAG system</em></h3>
+            <span class="pl-hint mono">hover or tap a stage →</span>
+          </div>
+          <div class="pl-track" data-lenis-prevent>
+            <div class="pl-steps">
+              <div class="pl-line" aria-hidden="true"><span></span></div>
+              <button type="button" class="pl-step" data-title="Ingest" data-text="Load PDFs, docs and web pages, then clean and normalise the text so nothing useful is lost on the way in." data-code='docs = load("knowledge_base/")'><span class="pl-dot"></span>Ingest</button>
+              <button type="button" class="pl-step" data-title="Chunk" data-text="Split documents into overlapping, meaning-preserving chunks — one of the biggest levers on retrieval quality." data-code="chunks = split(docs, size=512, overlap=64)"><span class="pl-dot"></span>Chunk</button>
+              <button type="button" class="pl-step" data-title="Embed" data-text="Turn every chunk into a dense vector that captures what it means, not just which keywords it contains." data-code="vectors = embed(chunks)"><span class="pl-dot"></span>Embed</button>
+              <button type="button" class="pl-step" data-title="Index" data-text="Store the vectors with their metadata in a vector database built for fast similarity search." data-code="store.upsert(vectors, metadata)"><span class="pl-dot"></span>Index</button>
+              <button type="button" class="pl-step" data-title="Retrieve" data-text="Hybrid search: BM25 and vectors fused with reciprocal rank fusion, then a cross-encoder reranks. In ClaimSense, reranking lifted hit@1 from 73% to 88%." data-code="context = rerank(query, rrf(bm25(query), vector(query)))[:5]"><span class="pl-dot"></span>Retrieve</button>
+              <button type="button" class="pl-step" data-title="Generate" data-text="Prompt the LLM with the question and the retrieved context, so the answer stays grounded and can cite its sources." data-code="answer = llm(prompt(query, context))"><span class="pl-dot"></span>Generate</button>
+              <button type="button" class="pl-step" data-title="Evaluate" data-text="Measure retrieval hit-rate, citation precision and whether the system abstains when it should — then study the failures. A RAG system is only as good as its evaluation." data-code="report = evaluate(answer, context, labels)"><span class="pl-dot"></span>Evaluate</button>
+            </div>
+          </div>
+          <div class="pl-detail" aria-live="polite">
+            <span class="pl-detail-num">01</span>
+            <div>
+              <h4 class="pl-detail-title">Ingest</h4>
+              <p class="pl-detail-text">Load PDFs, docs and web pages, then clean and normalise the text so nothing useful is lost on the way in.</p>
+            </div>
+            <code class="pl-detail-code mono">docs = load("knowledge_base/")</code>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STACK ============ -->
+    <section id="stack" class="section" data-section>
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-index">03</span>
+          <span class="section-kicker">Tech Stack</span>
+          <span class="section-rule"></span>
+        </header>
+        <h2 class="section-title" data-split-words>The toolkit behind <em>the work</em>.</h2>
+
+        <div class="bento">
+          <article class="bento-card card spotlight reveal span-2 bento-ai">
+            <div class="bento-head">
+              <span class="bento-icon"><svg width="22" height="22"><use href="#i-spark"/></svg></span>
+              <span class="bento-count mono">used in 6 projects</span>
+            </div>
+            <h3>Generative AI &amp; LLMs</h3>
+            <p>Agents that call tools, RAG that cites its sources, and evaluation that tells you when a prompt or model change made things worse.</p>
+            <div class="pills">
+              <span class="pill pill-strong">RAG</span><span class="pill pill-strong">AI Agents &amp; Tool Calling</span><span class="pill">Multi-agent Orchestration</span><span class="pill pill-strong">LLM Evaluation</span><span class="pill">Prompt Engineering</span><span class="pill">LoRA Fine-tuning</span><span class="pill">NL-to-SQL</span><span class="pill">Guardrails</span><span class="pill">MCP</span>
+            </div>
+            <div class="pills pills-sub">
+              <span class="pill-label mono">models</span><span class="pill">OpenAI-compatible APIs</span><span class="pill">Gemini</span><span class="pill">Groq</span><span class="pill">Claude</span><span class="pill">Ollama</span><span class="pill">Qwen / Llama / Phi</span>
+            </div>
+          </article>
+
+          <article class="bento-card card spotlight reveal">
+            <div class="bento-head">
+              <span class="bento-icon"><svg width="22" height="22"><use href="#i-search"/></svg></span>
+              <span class="bento-count mono">retrieval</span>
+            </div>
+            <h3>Retrieval &amp; Vector Search</h3>
+            <p>Hybrid search with rank fusion and cross-encoder reranking.</p>
+            <div class="pills">
+              <span class="pill pill-strong">FAISS</span><span class="pill">ChromaDB</span><span class="pill">pgvector</span><span class="pill">sentence-transformers</span><span class="pill">Cross-encoders</span><span class="pill">BM25</span><span class="pill">RRF</span>
+            </div>
+          </article>
+
+          <article class="bento-card card spotlight reveal">
+            <div class="bento-head">
+              <span class="bento-icon"><svg width="22" height="22"><use href="#i-chart"/></svg></span>
+              <span class="bento-count mono">modelling</span>
+            </div>
+            <h3>Machine Learning</h3>
+            <p>Gradient boosting, explainability, forecasting and models that adapt to drift.</p>
+            <div class="pills">
+              <span class="pill pill-strong">XGBoost</span><span class="pill pill-strong">LightGBM</span><span class="pill">Scikit-learn</span><span class="pill">SHAP</span><span class="pill">Optuna</span><span class="pill">River</span><span class="pill">Time-series</span><span class="pill">SMOTE</span><span class="pill">Statistical testing</span><span class="pill">spaCy</span><span class="pill">Pandas</span><span class="pill">NumPy</span>
+            </div>
+          </article>
+
+          <article class="bento-card card spotlight reveal">
+            <div class="bento-head">
+              <span class="bento-icon"><svg width="22" height="22"><use href="#i-branch"/></svg></span>
+              <span class="bento-count mono">lifecycle</span>
+            </div>
+            <h3>MLOps &amp; Monitoring</h3>
+            <p>Versioned data, tracked experiments, gated releases, drift alerts.</p>
+            <div class="pills">
+              <span class="pill pill-strong">MLflow</span><span class="pill">DVC</span><span class="pill pill-strong">Docker</span><span class="pill">GitHub Actions</span><span class="pill">Prometheus</span><span class="pill">Grafana</span><span class="pill">Drift detection</span>
+            </div>
+          </article>
+
+          <article class="bento-card card spotlight reveal">
+            <div class="bento-head">
+              <span class="bento-icon"><svg width="22" height="22"><use href="#i-server"/></svg></span>
+              <span class="bento-count mono">services</span>
+            </div>
+            <h3>Backend &amp; Data</h3>
+            <p>Async APIs, streaming pipelines and the databases behind them.</p>
+            <div class="pills">
+              <span class="pill pill-strong">FastAPI</span><span class="pill">Django REST</span><span class="pill">Flask</span><span class="pill pill-strong">Kafka</span><span class="pill">Redis</span><span class="pill">PostgreSQL</span><span class="pill">DuckDB</span><span class="pill">SQLAlchemy</span><span class="pill">WebSockets / SSE</span>
+            </div>
+          </article>
+
+          <article class="bento-card card spotlight reveal span-2">
+            <div class="bento-head">
+              <span class="bento-icon"><svg width="22" height="22"><use href="#i-code"/></svg></span>
+              <span class="bento-count mono">languages · frontend · shipping</span>
+            </div>
+            <h3>Languages, Frontend &amp; Deployment</h3>
+            <p>Python first, with enough TypeScript to give every model a real interface — and every project shipped to a public URL.</p>
+            <div class="pills">
+              <span class="pill pill-strong">Python</span><span class="pill pill-strong">SQL</span><span class="pill">TypeScript</span><span class="pill">JavaScript</span><span class="pill">Next.js</span><span class="pill">React</span><span class="pill">Tailwind</span><span class="pill">Streamlit</span><span class="pill">pytest</span>
+            </div>
+            <div class="pills pills-sub">
+              <span class="pill-label mono">deployed on</span><span class="pill">Vercel</span><span class="pill">Render</span><span class="pill">Hugging Face Spaces</span><span class="pill">Streamlit Cloud</span><span class="pill">Linux</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORK ============ -->
+    <section id="work" class="section" data-section>
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-index">04</span>
+          <span class="section-kicker">Selected Work</span>
+          <span class="section-rule"></span>
+        </header>
+        <div class="work-intro">
+          <h2 class="section-title" data-split-words>Systems with <em>real numbers</em> behind them.</h2>
+          <p class="section-sub reveal">Every project below is open source, the ML ones are evaluated on held-out data, and most have a live demo you can try right now.</p>
+        </div>
+
+        <div class="filters reveal" role="group" aria-label="Filter projects">
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All <span>11</span></button>
+          <button type="button" class="filter" data-filter="genai" aria-pressed="false">GenAI &amp; LLMs</button>
+          <button type="button" class="filter" data-filter="ml" aria-pressed="false">Machine Learning</button>
+          <button type="button" class="filter" data-filter="mlops" aria-pressed="false">MLOps</button>
+          <button type="button" class="filter" data-filter="backend" aria-pressed="false">Backend</button>
+          <button type="button" class="filter" data-filter="research" aria-pressed="false">Research</button>
+        </div>
+
+        <div class="projects projects-featured">
+          <article class="project project-lg card spotlight reveal" data-cats="genai ml backend">
+            <div class="project-top">
+              <span class="project-domain mono">Healthcare · ML + GenAI</span>
+              <span class="status status-done"><span class="status-dot"></span>Live</span>
+            </div>
+            <h3 class="project-title">ClaimSense</h3>
+            <p class="project-desc">Predicts which insurance claims will be denied before they're submitted, explains why, and answers billing questions with cited sources from real CMS Medicare manuals.</p>
+            <ul class="metrics">
+              <li><strong>0.891</strong><span>ROC-AUC on a future time window</span></li>
+              <li><strong>73→88%</strong><span>hit@1 after adding cross-encoder reranking</span></li>
+            </ul>
+            <ul class="project-points">
+              <li>LightGBM denial model with SHAP explanations, served by FastAPI in ~35 ms</li>
+              <li>Hybrid RAG: BM25 + FAISS fused with RRF, then reranked; abstains on out-of-scope questions</li>
+              <li>Optional LoRA pipeline distilling Qwen2.5-7B into 1.5B</li>
+            </ul>
+            <div class="tags"><span class="tag">LightGBM</span><span class="tag">SHAP</span><span class="tag">FAISS</span><span class="tag">BM25</span><span class="tag">LoRA</span><span class="tag">FastAPI</span><span class="tag">Next.js</span></div>
+            <div class="project-links">
+              <a class="plink plink-live" href="https://claimsense-red.vercel.app" target="_blank" rel="noopener noreferrer">Live demo<svg width="14" height="14"><use href="#i-arrow-up-right"/></svg></a>
+              <a class="plink" href="https://github.com/BGVRkReddy18/claimsense" target="_blank" rel="noopener noreferrer"><svg width="15" height="15"><use href="#i-github"/></svg>Code</a>
+            </div>
+          </article>
+
+          <article class="project project-lg card spotlight reveal" data-cats="ml genai backend mlops">
+            <div class="project-top">
+              <span class="project-domain mono">FinTech · Real-time ML</span>
+              <span class="status status-done"><span class="status-dot"></span>Live</span>
+            </div>
+            <h3 class="project-title">FinGuard</h3>
+            <p class="project-desc">Scores card transactions for fraud as they stream through Kafka, explains every decision, and hands flagged cases to an LLM risk-analyst agent — with a full audit trail.</p>
+            <ul class="metrics">
+              <li><strong>0.716</strong><span>PR-AUC vs 0.102 for the rules baseline</span></li>
+              <li><strong>0.15 ms</strong><span>p50 scoring latency</span></li>
+            </ul>
+            <ul class="project-points">
+              <li>XGBoost + SHAP with a Redis online feature store; train/serve skew measured</li>
+              <li>Tool-calling LLM agent recommends BLOCK / VERIFY / APPROVE; NL-to-SQL analytics</li>
+              <li>Django REST + PostgreSQL case workflow with JWT roles; MLflow, Docker, CI</li>
+            </ul>
+            <div class="tags"><span class="tag">Kafka</span><span class="tag">XGBoost</span><span class="tag">Redis</span><span class="tag">Django</span><span class="tag">LLM Agent</span><span class="tag">MLflow</span><span class="tag">Next.js</span></div>
+            <div class="project-links">
+              <a class="plink plink-live" href="https://finguard-swart.vercel.app" target="_blank" rel="noopener noreferrer">Live demo<svg width="14" height="14"><use href="#i-arrow-up-right"/></svg></a>
+              <a class="plink" href="https://github.com/BGVRkReddy18/finguard" target="_blank" rel="noopener noreferrer"><svg width="15" height="15"><use href="#i-github"/></svg>Code</a>
+            </div>
+          </article>
+
+          <article class="project project-lg card spotlight reveal" data-cats="genai backend">
+            <div class="project-top">
+              <span class="project-domain mono">Agentic AI · Analytics</span>
+              <span class="status status-done"><span class="status-dot"></span>Live</span>
+            </div>
+            <h3 class="project-title">InsightAgent</h3>
+            <p class="project-desc">An AI data analyst that shows its work: upload a CSV, ask in plain English, and get a report where every finding links to the exact SQL query behind it.</p>
+            <ul class="metrics">
+              <li><strong>20/20</strong><span>hostile SQL queries refused, data unchanged</span></li>
+              <li><strong>100%</strong><span>of report numbers checked against query results</span></li>
+            </ul>
+            <ul class="project-points">
+              <li>The LLM only chooses tools; validated read-only SQL runs on DuckDB</li>
+              <li>Self-repairs failed queries; live trace streamed over SSE</li>
+              <li>Evaluated on datasets with planted problems — failures published</li>
+            </ul>
+            <div class="tags"><span class="tag">AI Agents</span><span class="tag">Tool Calling</span><span class="tag">DuckDB</span><span class="tag">sqlglot</span><span class="tag">FastAPI</span><span class="tag">Next.js</span></div>
+            <div class="project-links">
+              <a class="plink plink-live" href="https://insightagent-mocha.vercel.app" target="_blank" rel="noopener noreferrer">Live demo<svg width="14" height="14"><use href="#i-arrow-up-right"/></svg></a>
+              <a class="plink" href="https://github.com/BGVRkReddy18/insightagent" target="_blank" rel="noopener noreferrer"><svg width="15" height="15"><use href="#i-github"/></svg>Code</a>
+            </div>
+          </article>
+
+          <article class="project project-lg card spotlight reveal" data-cats="genai">
+            <div class="project-top">
+              <span class="project-domain mono">Multi-agent · RAG</span>
+              <span class="status status-done"><span class="status-dot"></span>Live</span>
+            </div>
+            <h3 class="project-title">Deep Research Agent</h3>
+            <p class="project-desc">Turns a hard question into a cited research report: a planner splits it, parallel workers search and run hybrid RAG, and a synthesizer writes a report where every claim links to its source.</p>
+            <ul class="metrics">
+              <li><strong>2–6</strong><span>parallel research workers per question</span></li>
+              <li><strong>$0</strong><span>runs entirely on free tiers</span></li>
+            </ul>
+            <ul class="project-points">
+              <li>ChromaDB + BM25 with reciprocal rank fusion; local ONNX embeddings</li>
+              <li>Citations verified — unsupported claims are dropped</li>
+              <li>Provider failover, retries, JSON self-repair; fully testable offline</li>
+            </ul>
+            <div class="tags"><span class="tag">Multi-agent</span><span class="tag">Hybrid RAG</span><span class="tag">ChromaDB</span><span class="tag">asyncio</span><span class="tag">Streamlit</span></div>
+            <div class="project-links">
+              <a class="plink plink-live" href="https://bgvrkreddy18-deep-research-agent-app-pbr9si.streamlit.app/" target="_blank" rel="noopener noreferrer">Live demo<svg width="14" height="14"><use href="#i-arrow-up-right"/></svg></a>
+              <a class="plink" href="https://github.com/BGVRkReddy18/deep-research-agent" target="_blank" rel="noopener noreferrer"><svg width="15" height="15"><use href="#i-github"/></svg>Code</a>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="projects-subhead reveal"><span class="mono">//</span> More projects &amp; research</h3>
+        <div class="projects projects-grid">
+          <article class="project card spotlight tilt reveal" data-cats="genai mlops">
+            <div class="project-top"><span class="project-domain mono">LLM Evaluation</span><span class="status status-done"><span class="status-dot"></span>Live</span></div>
+            <h3 class="project-title">LLM Checkpoint</h3>
+            <p class="project-desc">Catches it when an LLM app gets worse: repeated test runs, statistical regression detection and a CI quality gate.</p>
+            <p class="metric-inline"><strong>95.6% vs 79.0%</strong> llama3.2 vs phi3, p &lt; 0.0001</p>
+            <div class="tags"><span class="tag">Ollama</span><span class="tag">Claude</span><span class="tag">Statistics</span><span class="tag">FastAPI</span></div>
+            <div class="project-links">
+              <a class="plink plink-live" href="https://huggingface.co/spaces/krishnareddy07/llm-checkpoint" target="_blank" rel="noopener noreferrer">Demo<svg width="14" height="14"><use href="#i-arrow-up-right"/></svg></a>
+              <a class="plink" href="https://github.com/BGVRkReddy18/llm-reliability-evaluation" target="_blank" rel="noopener noreferrer"><svg width="15" height="15"><use href="#i-github"/></svg>Code</a>
+            </div>
+          </article>
+
+          <article class="project card spotlight tilt reveal" data-cats="genai research ml">
+            <div class="project-top"><span class="project-domain mono">RAG Research</span><span class="status status-done"><span class="status-dot"></span>Live</span></div>
+            <h3 class="project-title">CloudRAG-Adapt</h3>
+            <p class="project-desc">A complexity classifier routes each question to one of four retrieval depths, so heavy RAG is spent only where it's needed.</p>
+            <p class="metric-inline"><strong>4 routes</strong> direct → light → medium → multi-hop</p>
+            <div class="tags"><span class="tag">FAISS</span><span class="tag">Cross-encoder</span><span class="tag">spaCy</span><span class="tag">HotpotQA</span></div>
+            <div class="project-links">
+              <a class="plink plink-live" href="https://cloudrag-adapt.streamlit.app/" target="_blank" rel="noopener noreferrer">Demo<svg width="14" height="14"><use href="#i-arrow-up-right"/></svg></a>
+              <a class="plink" href="https://github.com/BGVRkReddy18/CloudRAG-Adapt" target="_blank" rel="noopener noreferrer"><svg width="15" height="15"><use href="#i-github"/></svg>Code</a>
+            </div>
+          </article>
+
+          <article class="project card spotlight tilt reveal" data-cats="ml mlops">
+            <div class="project-top"><span class="project-domain mono">MLOps</span><span class="status status-done"><span class="status-dot"></span>Live</span></div>
+            <h3 class="project-title">Churn MLOps</h3>
+            <p class="project-desc">The full ML lifecycle: versioned data, Optuna tuning, a quality-gated model registry, monitoring and CI/CD.</p>
+            <p class="metric-inline"><strong>0.846 ROC-AUC</strong> · 77.8% of churners caught</p>
+            <div class="tags"><span class="tag">DVC</span><span class="tag">MLflow</span><span class="tag">Optuna</span><span class="tag">Grafana</span></div>
+            <div class="project-links">
+              <a class="plink plink-live" href="https://churn-mlops-j1pi.onrender.com" target="_blank" rel="noopener noreferrer">Demo<svg width="14" height="14"><use href="#i-arrow-up-right"/></svg></a>
+              <a class="plink" href="https://github.com/BGVRkReddy18/churn-mlops" target="_blank" rel="noopener noreferrer"><svg width="15" height="15"><use href="#i-github"/></svg>Code</a>
+            </div>
+          </article>
+
+          <article class="project card spotlight tilt reveal" data-cats="ml mlops">
+            <div class="project-top"><span class="project-domain mono">Concept Drift</span><span class="status status-done"><span class="status-dot"></span>Live</span></div>
+            <h3 class="project-title">DriftGuard</h3>
+            <p class="project-desc">Real-time fraud scoring that learns from late-arriving labels and notices when fraudsters change behaviour.</p>
+            <p class="metric-inline"><strong>+10% PR-AUC</strong> over a static model after drift</p>
+            <div class="tags"><span class="tag">LightGBM</span><span class="tag">River</span><span class="tag">FastAPI</span><span class="tag">Streamlit</span></div>
+            <div class="project-links">
+              <a class="plink plink-live" href="https://driftguard-fraud-detection-e3xynukozz2no7odf2a8vh.streamlit.app/" target="_blank" rel="noopener noreferrer">Demo<svg width="14" height="14"><use href="#i-arrow-up-right"/></svg></a>
+              <a class="plink" href="https://github.com/BGVRkReddy18/driftguard-fraud-detection" target="_blank" rel="noopener noreferrer"><svg width="15" height="15"><use href="#i-github"/></svg>Code</a>
+            </div>
+          </article>
+
+          <article class="project card spotlight tilt reveal" data-cats="ml">
+            <div class="project-top"><span class="project-domain mono">Forecasting</span><span class="status status-done"><span class="status-dot"></span>Live</span></div>
+            <h3 class="project-title">ForecastIQ</h3>
+            <p class="project-desc">28-day demand forecasts for 180 SKU-store series with calibrated uncertainty, turned into replenishment and pricing decisions.</p>
+            <p class="metric-inline"><strong>34% lower error</strong> than the seasonal-naive benchmark</p>
+            <div class="tags"><span class="tag">Gradient Boosting</span><span class="tag">Holt-Winters</span><span class="tag">Conformal</span><span class="tag">Flask</span></div>
+            <div class="project-links">
+              <a class="plink plink-live" href="https://forecastiq-2864.onrender.com" target="_blank" rel="noopener noreferrer">Demo<svg width="14" height="14"><use href="#i-arrow-up-right"/></svg></a>
+              <a class="plink" href="https://github.com/BGVRkReddy18/demand-forecasting-bi-platform" target="_blank" rel="noopener noreferrer"><svg width="15" height="15"><use href="#i-github"/></svg>Code</a>
+            </div>
+          </article>
+
+          <article class="project card spotlight tilt reveal" data-cats="backend">
+            <div class="project-top"><span class="project-domain mono">Backend · Reliability</span><span class="status status-done"><span class="status-dot"></span>Live</span></div>
+            <h3 class="project-title">API Sentinel</h3>
+            <p class="project-desc">Real-time API monitoring: async health checks, p50/p95/p99 latency, statistical anomaly alerts and a public status page.</p>
+            <p class="metric-inline"><strong>Async + WebSockets</strong> live React dashboard</p>
+            <div class="tags"><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">Alembic</span><span class="tag">React</span></div>
+            <div class="project-links">
+              <a class="plink plink-live" href="https://api-sentinel-zmen.onrender.com" target="_blank" rel="noopener noreferrer">Demo<svg width="14" height="14"><use href="#i-arrow-up-right"/></svg></a>
+              <a class="plink" href="https://github.com/BGVRkReddy18/api-sentinel" target="_blank" rel="noopener noreferrer"><svg width="15" height="15"><use href="#i-github"/></svg>Code</a>
+            </div>
+          </article>
+
+          <article class="project card spotlight tilt reveal" data-cats="ml research">
+            <div class="project-top"><span class="project-domain mono">IEEE · ICMACC 2026</span><span class="status status-done"><svg width="12" height="12"><use href="#i-check"/></svg>Published</span></div>
+            <h3 class="project-title">Student Dropout Prediction</h3>
+            <p class="project-desc">An explainable early-warning framework: four feature-ranking methods vote, nine classifiers compete under 10-fold CV, and SHAP shows which factors drive dropout risk.</p>
+            <p class="metric-inline"><strong>90.4% ROC-AUC</strong> · features cut 36 → 15</p>
+            <div class="tags"><span class="tag">XGBoost</span><span class="tag">LightGBM</span><span class="tag">SMOTE</span><span class="tag">SHAP</span><span class="tag">Friedman test</span></div>
+            <div class="project-links">
+              <a class="plink" href="https://github.com/BGVRkReddy18/student-dropout-prediction" target="_blank" rel="noopener noreferrer"><svg width="15" height="15"><use href="#i-github"/></svg>Code</a>
+            </div>
+          </article>
+
+          <article class="project card spotlight tilt reveal" data-cats="research">
+            <div class="project-top"><span class="project-domain mono">Publication</span><span class="status status-done"><svg width="12" height="12"><use href="#i-check"/></svg>ICESI-2024</span></div>
+            <h3 class="project-title">Cyber Security Threats</h3>
+            <p class="project-desc">A published research paper on the modern cyber-security threat landscape, presented at ICESI-2024 during my B.Tech.</p>
+            <p class="metric-inline"><strong>Conference paper</strong> · ICESI-2024</p>
+            <div class="tags"><span class="tag">Research</span><span class="tag">Cyber Security</span></div>
+          </article>
+        </div>
+
+        <p class="demo-note mono reveal">Demos run on free hosting — the first load may take up to a minute while the server wakes up.</p>
+        <div class="work-cta reveal">
+          <a href="https://github.com/BGVRkReddy18" target="_blank" rel="noopener noreferrer" class="btn btn-ghost magnetic">
+            <svg width="18" height="18"><use href="#i-github"/></svg>
+            <span>See all repositories</span>
+            <svg width="16" height="16"><use href="#i-arrow-up-right"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ JOURNEY ============ -->
+    <section id="journey" class="section" data-section>
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-index">05</span>
+          <span class="section-kicker">Journey</span>
+          <span class="section-rule"></span>
+        </header>
+        <h2 class="section-title" data-split-words>Education &amp; <em>experience</em>.</h2>
+
+        <ol class="journey">
+          <li class="journey-track" aria-hidden="true"><span class="journey-fill"></span></li>
+
+          <li class="journey-item reveal">
+            <span class="journey-dot"></span>
+            <div class="journey-date mono">2025 — 2027</div>
+            <div class="journey-card card spotlight">
+              <span class="chip">Education</span>
+              <h3>M.Tech — Computer Science &amp; Engineering (AI &amp; ML)</h3>
+              <p class="journey-org">Amity University Hyderabad</p>
+              <p class="journey-highlight">CGPA <strong>9.31</strong></p>
+              <p class="journey-detail">Coursework: Artificial Intelligence, Machine Learning, DBMS, Mathematical Foundations for AI/ML, Data Structures &amp; Algorithms.</p>
+              <p class="journey-detail">Published an IEEE paper at ICMACC 2026 on explainable student-dropout prediction.</p>
+            </div>
+          </li>
+
+          <li class="journey-item reveal">
+            <span class="journey-dot"></span>
+            <div class="journey-date mono">Jun — Sep 2025</div>
+            <div class="journey-card card spotlight">
+              <span class="chip chip-accent">Experience</span>
+              <h3>Web Development Intern</h3>
+              <p class="journey-org">IBM SkillsBuild</p>
+              <ul class="journey-list">
+                <li>Developed responsive web pages with HTML and CSS.</li>
+                <li>Focused on clean layouts and user-friendly interfaces.</li>
+              </ul>
+              <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Responsive design</span></div>
+            </div>
+          </li>
+
+          <li class="journey-item reveal">
+            <span class="journey-dot"></span>
+            <div class="journey-date mono">2021 — 2025</div>
+            <div class="journey-card card spotlight">
+              <span class="chip">Education</span>
+              <h3>B.Tech — Computer Science &amp; Engineering</h3>
+              <p class="journey-org">Chandigarh University</p>
+              <p class="journey-highlight">CGPA <strong>7.5</strong></p>
+              <p class="journey-detail">Published a research paper on Cyber Security Threats at ICESI-2024.</p>
+            </div>
+          </li>
+
+          <li class="journey-item reveal">
+            <span class="journey-dot"></span>
+            <div class="journey-date mono">2019 — 2021</div>
+            <div class="journey-card card spotlight">
+              <span class="chip">Education</span>
+              <h3>Class XII — MPC</h3>
+              <p class="journey-org">Resonance Junior College</p>
+              <p class="journey-highlight">Score <strong>85%</strong></p>
+            </div>
+          </li>
+        </ol>
+
+        <div id="certifications" class="certs" data-section>
+          <h3 class="certs-title reveal"><span class="mono">//</span> Certifications</h3>
+          <ul class="cert-list">
+            <li class="cert reveal"><span class="cert-name">Cloud Certification</span><span class="cert-line"></span><span class="status status-building"><span class="status-dot"></span>In progress</span></li>
+            <li class="cert reveal"><span class="cert-name">Machine Learning Specialization</span><span class="cert-line"></span><span class="status status-building"><span class="status-dot"></span>In progress</span></li>
+            <li class="cert reveal"><span class="cert-name">Advanced Python</span><span class="cert-line"></span><span class="status status-planned">Planned</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section contact" data-section>
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-index">06</span>
+          <span class="section-kicker">Contact</span>
+          <span class="section-rule"></span>
+        </header>
+
+        <h2 class="contact-title" data-split-words>Let's build something <em>intelligent</em>.</h2>
+        <p class="section-sub reveal">I'm looking for AI Engineer, ML Engineer and GenAI roles — and I'm always up for a good conversation about LLMs, RAG or software. My inbox is open.</p>
+
+        <div class="contact-grid">
+          <div class="contact-left">
+            <div class="email-block reveal">
+              <a href="mailto:bommareddy.7vs@gmail.com" class="email-link" data-cursor="Write">bommareddy.7vs@gmail.com</a>
+              <button type="button" class="copy-btn" data-copy-email aria-label="Copy email address">
+                <svg width="16" height="16"><use href="#i-copy"/></svg><span>Copy</span>
+              </button>
+            </div>
+
+            <ul class="contact-links">
+              <li class="reveal">
+                <a href="https://www.linkedin.com/in/bgvr-krishna-reddy-4aa6b61b1/" target="_blank" rel="noopener noreferrer">
+                  <svg width="20" height="20"><use href="#i-linkedin"/></svg>
+                  <span>LinkedIn</span>
+                  <span class="cl-sub">Let's connect</span>
+                  <svg class="cl-arrow" width="18" height="18"><use href="#i-arrow-up-right"/></svg>
+                </a>
+              </li>
+              <li class="reveal">
+                <a href="https://github.com/BGVRkReddy18" target="_blank" rel="noopener noreferrer">
+                  <svg width="20" height="20"><use href="#i-github"/></svg>
+                  <span>GitHub</span>
+                  <span class="cl-sub">@BGVRkReddy18</span>
+                  <svg class="cl-arrow" width="18" height="18"><use href="#i-arrow-up-right"/></svg>
+                </a>
+              </li>
+              <li class="reveal">
+                <div>
+                  <svg width="20" height="20"><use href="#i-pin"/></svg>
+                  <span>Hyderabad, India</span>
+                  <span class="cl-sub">IST · UTC+5:30</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form card reveal" id="contact-form" novalidate>
+            <div class="form-head">
+              <span class="mono">new_message.txt</span>
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="field">
+              <input type="text" id="cf-name" name="name" required autocomplete="name" placeholder=" " />
+              <label for="cf-name">Your name</label>
+            </div>
+            <div class="field">
+              <input type="email" id="cf-email" name="email" required autocomplete="email" placeholder=" " />
+              <label for="cf-email">Email address</label>
+            </div>
+            <div class="field">
+              <textarea id="cf-message" name="message" rows="5" required placeholder=" "></textarea>
+              <label for="cf-message">What would you like to build?</label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block magnetic">
+              <span class="btn-label">Send message</span>
+              <svg width="18" height="18"><use href="#i-arrow"/></svg>
+            </button>
+            <p class="form-note" id="form-note" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <p class="footer-big" aria-hidden="true">Krishna Reddy</p>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© <span data-year>2026</span> Krishna Reddy. Designed &amp; engineered by hand.</p>
+        <p class="footer-hint mono">Press <kbd>⌘</kbd> <kbd>K</kbd> to navigate</p>
+        <div class="footer-socials">
+          <a href="https://github.com/BGVRkReddy18" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg width="18" height="18"><use href="#i-github"/></svg></a>
+          <a href="https://www.linkedin.com/in/bgvr-krishna-reddy-4aa6b61b1/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg width="18" height="18"><use href="#i-linkedin"/></svg></a>
+          <a href="mailto:bommareddy.7vs@gmail.com" aria-label="Email"><svg width="18" height="18"><use href="#i-mail"/></svg></a>
+          <a href="#hero" class="to-top" aria-label="Back to top">↑ Top</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Command palette -->
+  <div class="palette" id="palette" role="dialog" aria-modal="true" aria-label="Command menu" hidden>
+    <div class="palette-backdrop" data-palette-close></div>
+    <div class="palette-panel">
+      <div class="palette-search">
+        <svg width="18" height="18"><use href="#i-search"/></svg>
+        <input id="palette-input" type="text" placeholder="Type a command or search…" autocomplete="off" spellcheck="false" aria-controls="palette-list" />
+        <kbd>esc</kbd>
+      </div>
+      <ul class="palette-list" id="palette-list" role="listbox"></ul>
+      <div class="palette-foot mono"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>↵</kbd> select</span></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
