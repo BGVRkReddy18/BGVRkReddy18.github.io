@@ -951,6 +951,8 @@ html:not(.js) #preloader, .reduced-motion #preloader { display: none; }
 .cert:hover { padding-left: 14px; }
 .cert-name { font-family: var(--font-display); font-size: clamp(1.05rem, 2vw, 1.35rem); font-weight: 500; letter-spacing: -0.015em; }
 .cert-line { flex: 1; height: 1px; background: repeating-linear-gradient(90deg, var(--line-strong) 0 4px, transparent 4px 9px); }
+.cert-issuer { font-size: 0.78rem; color: var(--text-2); white-space: nowrap; }
+.cert-name em { font-family: var(--font-serif); font-style: italic; font-weight: 400; }
 
 /* 17. Contact -------------------------------------------------------------- */
 .contact-title {
@@ -1192,7 +1194,7 @@ html:not(.js) #preloader, .reduced-motion #preloader { display: none; }
   .now-list li { grid-template-columns: 1fr; gap: 2px; }
   .cert { flex-wrap: wrap; gap: 8px; }
   .cert-line { display: none; }
-  .cert .status { margin-left: auto; }
+  .cert .status, .cert .cert-issuer { margin-left: auto; }
   .contact-links a, .contact-links div { grid-template-columns: 20px 1fr 18px; }
   .cl-sub { display: none; }
   .contact-form { padding: 20px; }
