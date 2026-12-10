@@ -5,7 +5,7 @@ import { EMAIL } from '../state.js';
  * Paste your Formspree endpoint here (https://formspree.io → New form) to receive
  * messages directly. While empty, the form opens the visitor's mail app instead.
  */
-const FORM_ENDPOINT = '';
+const FORM_ENDPOINT = 'https://formspree.io/f/xpprqvdn';
 
 let toastTimer;
 export function toast(message) {
