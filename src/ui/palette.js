@@ -20,7 +20,12 @@ const COMMANDS = [
   { group: 'Projects', label: 'LLM Checkpoint — live demo', keywords: 'evaluation llm testing', icon: 'arrow-up-right', run: () => window.open('https://huggingface.co/spaces/krishnareddy07/llm-checkpoint', '_blank', 'noopener') },
   { group: 'Actions', label: 'Copy email address', keywords: 'mail clipboard', icon: 'copy', hint: EMAIL, run: () => copyEmail() },
   { group: 'Actions', label: 'Send an email', icon: 'mail', run: () => { location.href = `mailto:${EMAIL}`; } },
-  { group: 'Actions', label: 'Download résumé', keywords: 'resume cv pdf', icon: 'download', when: () => state.resumeAvailable, run: () => window.open(LINKS.resume, '_blank') },
+  { group: 'Actions', label: 'View résumé', keywords: 'resume cv pdf open', icon: 'arrow-up-right', when: () => state.resumeAvailable, run: () => window.open(LINKS.resume, '_blank', 'noopener') },
+  { group: 'Actions', label: 'Download résumé', keywords: 'resume cv pdf save', icon: 'download', when: () => state.resumeAvailable, run: () => {
+    const a = document.createElement('a');
+    a.href = LINKS.resume; a.download = 'BGVRKrishnaReddy_AI_Engineer_Resume.pdf';
+    document.body.appendChild(a); a.click(); a.remove();
+  } },
   { group: 'Links', label: 'GitHub', keywords: 'code repositories', icon: 'github', hint: '@BGVRkReddy18', run: () => window.open(LINKS.github, '_blank', 'noopener') },
   { group: 'Links', label: 'LinkedIn', keywords: 'connect network', icon: 'linkedin', run: () => window.open(LINKS.linkedin, '_blank', 'noopener') },
 ];
