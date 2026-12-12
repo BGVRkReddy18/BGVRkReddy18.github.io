@@ -224,11 +224,11 @@
                 <span class="stat-label">M.Tech CGPA</span>
               </div>
               <div class="stat card spotlight reveal">
-                <span class="stat-value"><span data-count="12">12</span></span>
+                <span class="stat-value"><span data-count="13">13</span></span>
                 <span class="stat-label">Open-source projects</span>
               </div>
               <div class="stat card spotlight reveal">
-                <span class="stat-value"><span data-count="10">10</span></span>
+                <span class="stat-value"><span data-count="11">11</span></span>
                 <span class="stat-label">Live demos</span>
               </div>
               <div class="stat card spotlight reveal">
@@ -279,7 +279,7 @@
             <div class="focus-top"><span class="focus-num">i.</span><span class="focus-role">AI Engineer · LLM Engineer</span></div>
             <h3>LLM &amp; RAG Systems</h3>
             <p>Hybrid retrieval (BM25 + vectors, rank fusion, cross-encoder reranking) that grounds models in real data and cites its sources — plus agents that plan, call tools and verify their own output.</p>
-            <div class="tags"><span class="tag">Hybrid RAG</span><span class="tag">AI Agents</span><span class="tag">FAISS</span><span class="tag">ChromaDB</span><span class="tag">pgvector</span></div>
+            <div class="tags"><span class="tag">Hybrid RAG</span><span class="tag">AI Agents</span><span class="tag">LangGraph</span><span class="tag">FAISS</span><span class="tag">ChromaDB</span></div>
           </article>
           <article class="focus-card card spotlight reveal">
             <div class="focus-top"><span class="focus-num">ii.</span><span class="focus-role">GenAI Engineer</span></div>
@@ -344,12 +344,12 @@
           <article class="bento-card card spotlight reveal span-2 bento-ai">
             <div class="bento-head">
               <span class="bento-icon"><svg width="22" height="22"><use href="#i-spark"/></svg></span>
-              <span class="bento-count mono">used in 6 projects</span>
+              <span class="bento-count mono">used in 7 projects</span>
             </div>
             <h3>Generative AI &amp; LLMs</h3>
             <p>Agents that call tools, RAG that cites its sources, and evaluation that tells you when a prompt or model change made things worse.</p>
             <div class="pills">
-              <span class="pill pill-strong">RAG</span><span class="pill pill-strong">AI Agents &amp; Tool Calling</span><span class="pill">Multi-agent Orchestration</span><span class="pill pill-strong">LLM Evaluation</span><span class="pill">Prompt Engineering</span><span class="pill">LoRA Fine-tuning</span><span class="pill">NL-to-SQL</span><span class="pill">Guardrails</span><span class="pill">MCP</span>
+              <span class="pill pill-strong">RAG</span><span class="pill pill-strong">AI Agents &amp; Tool Calling</span><span class="pill pill-strong">LangGraph</span><span class="pill">LangChain</span><span class="pill">Multi-agent Orchestration</span><span class="pill">Human-in-the-loop</span><span class="pill">Agent Memory</span><span class="pill pill-strong">LLM Evaluation</span><span class="pill">Prompt Engineering</span><span class="pill">LoRA Fine-tuning</span><span class="pill">NL-to-SQL</span><span class="pill">Guardrails</span><span class="pill">MCP</span>
             </div>
             <div class="pills pills-sub">
               <span class="pill-label mono">models</span><span class="pill">OpenAI-compatible APIs</span><span class="pill">Gemini</span><span class="pill">Groq</span><span class="pill">Claude</span><span class="pill">Ollama</span><span class="pill">Qwen / Llama / Phi</span>
@@ -514,32 +514,44 @@
             </div>
           </article>
 
-          <article class="project project-lg card spotlight reveal" data-cats="genai">
+          <article class="project project-lg card spotlight reveal" data-cats="genai backend">
             <div class="project-top">
-              <span class="project-domain mono">Multi-agent · RAG</span>
+              <span class="project-domain mono">Agentic AI · E-commerce</span>
               <span class="status status-done"><span class="status-dot"></span>Live</span>
             </div>
-            <h3 class="project-title">Deep Research Agent</h3>
-            <p class="project-desc">Turns a hard question into a cited research report: a planner splits it, parallel workers search and run hybrid RAG, and a synthesizer writes a report where every claim links to its source.</p>
+            <h3 class="project-title">Counter</h3>
+            <p class="project-desc">A multi-agent shopping assistant for a demo store: it searches the catalogue, fills the bag, checks out, tracks orders and books returns. Anything that moves money waits for the customer to approve it.</p>
             <ul class="metrics">
-              <li><strong>2–6</strong><span>parallel research workers per question</span></li>
-              <li><strong>$0</strong><span>runs entirely on free tiers</span></li>
+              <li><strong>4</strong><span>specialist agents routed by a LangGraph supervisor</span></li>
+              <li><strong>13</strong><span>tools, each agent seeing only the ones it needs</span></li>
             </ul>
             <ul class="project-points">
-              <li>ChromaDB + BM25 with reciprocal rank fusion; local ONNX embeddings</li>
-              <li>Citations verified — unsupported claims are dropped</li>
-              <li>Provider failover, retries, JSON self-repair; fully testable offline</li>
+              <li>Human-in-the-loop: checkout, cancellation and returns are staged by tools and run only after the customer confirms</li>
+              <li>Hybrid RAG (BM25 + embeddings, RRF) with price, size and stock filtered before ranking</li>
+              <li>Long-term memory, card/OTP redaction and prompt-injection guardrails; streamed UI events over SSE</li>
             </ul>
-            <div class="tags"><span class="tag">Multi-agent</span><span class="tag">Hybrid RAG</span><span class="tag">ChromaDB</span><span class="tag">asyncio</span><span class="tag">Streamlit</span></div>
+            <div class="tags"><span class="tag">LangGraph</span><span class="tag">Multi-agent</span><span class="tag">Human-in-the-loop</span><span class="tag">Hybrid RAG</span><span class="tag">FastAPI</span><span class="tag">Next.js</span></div>
             <div class="project-links">
-              <a class="plink plink-live" href="https://bgvrkreddy18-deep-research-agent-app-pbr9si.streamlit.app/" target="_blank" rel="noopener noreferrer">Live demo<svg width="14" height="14"><use href="#i-arrow-up-right"/></svg></a>
-              <a class="plink" href="https://github.com/BGVRkReddy18/deep-research-agent" target="_blank" rel="noopener noreferrer"><svg width="15" height="15"><use href="#i-github"/></svg>Code</a>
+              <a class="plink plink-live" href="https://counter-shopping-assistant.vercel.app" target="_blank" rel="noopener noreferrer">Live demo<svg width="14" height="14"><use href="#i-arrow-up-right"/></svg></a>
+              <a class="plink" href="https://github.com/BGVRkReddy18/counter-shopping-assistant" target="_blank" rel="noopener noreferrer"><svg width="15" height="15"><use href="#i-github"/></svg>Code</a>
             </div>
           </article>
         </div>
 
         <h3 class="projects-subhead reveal"><span class="mono">//</span> More projects &amp; research</h3>
         <div class="projects projects-grid">
+          <article class="project card spotlight tilt reveal" data-cats="genai">
+            <div class="project-top"><span class="project-domain mono">Multi-agent · RAG</span><span class="status status-done"><span class="status-dot"></span>Live</span></div>
+            <h3 class="project-title">Deep Research Agent</h3>
+            <p class="project-desc">Turns a hard question into a cited report: a planner splits it, parallel workers run hybrid RAG, and a synthesizer writes it up.</p>
+            <p class="metric-inline"><strong>2–6 workers</strong> every claim linked to its source</p>
+            <div class="tags"><span class="tag">Multi-agent</span><span class="tag">ChromaDB</span><span class="tag">BM25</span><span class="tag">Streamlit</span></div>
+            <div class="project-links">
+              <a class="plink plink-live" href="https://bgvrkreddy18-deep-research-agent-app-pbr9si.streamlit.app/" target="_blank" rel="noopener noreferrer">Demo<svg width="14" height="14"><use href="#i-arrow-up-right"/></svg></a>
+              <a class="plink" href="https://github.com/BGVRkReddy18/deep-research-agent" target="_blank" rel="noopener noreferrer"><svg width="15" height="15"><use href="#i-github"/></svg>Code</a>
+            </div>
+          </article>
+
           <article class="project card spotlight tilt reveal" data-cats="genai mlops">
             <div class="project-top"><span class="project-domain mono">LLM Evaluation</span><span class="status status-done"><span class="status-dot"></span>Live</span></div>
             <h3 class="project-title">LLM Checkpoint</h3>

@@ -14,6 +14,7 @@ const COMMANDS = [
   { group: 'Navigate', label: 'Certifications', keywords: 'certificates courses', icon: 'arrow', hint: '05', run: () => scrollToTarget('#certifications') },
   { group: 'Navigate', label: 'Contact', keywords: 'hire message form reach', icon: 'arrow', hint: '06', run: () => scrollToTarget('#contact') },
   { group: 'Projects', label: 'ClaimSense — live demo', keywords: 'healthcare rag lightgbm', icon: 'arrow-up-right', run: () => window.open('https://claimsense-red.vercel.app', '_blank', 'noopener') },
+  { group: 'Projects', label: 'Counter — live demo', keywords: 'shopping assistant langgraph multi-agent', icon: 'arrow-up-right', run: () => window.open('https://counter-shopping-assistant.vercel.app', '_blank', 'noopener') },
   { group: 'Projects', label: 'FinGuard — live demo', keywords: 'fraud kafka xgboost agent', icon: 'arrow-up-right', run: () => window.open('https://finguard-swart.vercel.app', '_blank', 'noopener') },
   { group: 'Projects', label: 'InsightAgent — live demo', keywords: 'agent sql analyst', icon: 'arrow-up-right', run: () => window.open('https://insightagent-mocha.vercel.app', '_blank', 'noopener') },
   { group: 'Projects', label: 'Deep Research Agent — live demo', keywords: 'multi-agent rag research', icon: 'arrow-up-right', run: () => window.open('https://bgvrkreddy18-deep-research-agent-app-pbr9si.streamlit.app/', '_blank', 'noopener') },
